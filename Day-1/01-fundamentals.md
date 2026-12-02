@@ -18,3 +18,51 @@
 6. **Community Support:** Large community provides documentation, tutorials, and troubleshooting support.
 7. **Integration:** Integrates with Jenkins, Docker, Kubernetes, Ansible, and CI/CD pipelines.
 8. **HCL Language:** Uses human-readable HashiCorp Configuration Language (HCL) to define infrastructure.
+
+
+**From TWS**
+
+block parameter  
+arguments
+           ---  parameters --- 
+resource "local_file" "my_file" {
+  filename = "localdemo"
+  content  = "best lerning for aws"
+}
+
+- single block yani yaha par resource
+- local_file  # local is provider(plugin) and file is type of resource
+- ls -a -> .terraform -> cd terra -> providers
+-------------------------------------------------------------------------------------------
+- pure block ko terraform ke andar indentify karne ke liye ek unique naam chahiye hota hai yaha my file vahi reference name hai 
+below expmnaed line 
+### **Why is&#x20;**`my_file`**&#x20;required?**
+
+`my_file` ek unique reference name hai, jiske through Terraform apne code mein particular resource block ko identify aur refer karta hai.
+
+**Yaad rakho:** `my_file` actual file ka naam nahi hai. Actual file ka naam `filename` argument se decide hota hai.
+
+### **Example se samjho**
+
+Maan lo tumhe Terraform se 2 files create karni hain:
+
+```
+resource "local_file" "first_file" {
+  filename = "localdemo"
+  content  = "best learning for aws"
+}
+
+resource "local_file" "second_file" {
+  filename = "terraform"
+  content  = "learning terraform"
+}
+```
+
+Ab Terraform ko kaise pata chalega ki kis resource ki baat ho rahi hai?
+
+- `local_file.first_file` → First file resource.
+- `local_file.second_file` → Second file resource.
+
+**Practical use:** Agar tumhe first file ka filename output mein print karna hai, toh `local_file.first_file.filename` se us resource ko refer kar sakte ho.
+
+-------------------------------------------------------------------------------------------

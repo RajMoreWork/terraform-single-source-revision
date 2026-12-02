@@ -11,3 +11,4 @@
 9. **Apply:** `terraform apply` executes the planned changes to create, update, or destroy infrastructure.
 10. **Workspace:** Allows you to manage separate Terraform state environments, such as Development, Staging, and Production.
 11. **Remote Backend:** Stores Terraform state files remotely (e.g., AWS S3 or Terraform Cloud) for centralized storage and team collaboration.
+12. **Arguments** jo hum configuration (`.tf`) file mein define karte hain.

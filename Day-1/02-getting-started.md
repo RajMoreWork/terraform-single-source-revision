@@ -12,3 +12,27 @@
 11. **Workspace:** Allows you to manage separate Terraform state environments, such as Development, Staging, and Production.
 12. **Remote Backend:** Stores Terraform state files remotely (e.g., AWS S3 or Terraform Cloud) for centralized storage and team collaboration.
 13. **Arguments** jo hum configuration (`.tf`) file mein define karte hain.
+
+**TWS**
+- Agar mujhe S3 resource banana hai, toh block ka type `resource` rahega.
+- AWS ki services use karne ke liye provider ka name `aws` rahega.
+- Is resource ko locally refer karne ke liye `my_bucket` reference name use karenge.
+
+**Example: S3 Bucket Resource**
+
+```
+provider "aws" {
+  region = "ap-south-1"
+}
+
+resource "aws_s3_bucket" "my_bucket" {
+  bucket = "my-demo-bucket-12345"
+}
+```
+
+**Yahan:**
+
+- `resource` → Resource block.
+- `aws_s3_bucket` → AWS S3 resource type.
+- `my_bucket` → Local reference name.
+- `bucket` → Argument (S3 bucket ka naam).

@@ -1,3 +1,10 @@
+-> https://registry.terraform.io/modules/terraform-aws-modules/vpc/aws/latest
+-> https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket
+-> https://developer.hashicorp.com/terraform/language/meta-arguments/for_each
+-> https://registry.terraform.io/providers/hashicorp/aws/latest/docs
+-> https://registry.terraform.io/
+-> https://developer.hashicorp.com/terraform/cli/commands/apply
+
 
 **AWS + Terrafrom + linux** = ek sath prepare karo bro kuch alag alag nahi
 
